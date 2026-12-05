@@ -231,6 +231,36 @@
   * [LXIV.III ?i??o?s ??](14.otium-work-in-progress.md#lxiviii-ios-)
 * **[LXV. Что дальше?](14.otium-work-in-progress.md#lxv-что-дальше)**
 
+### Часть 15. Добро пожаловать. Снова.
+
+[Читать здесь](15.otium-welcome-back-again.md) · [читать на сайте](https://tflavius.github.io/ru/welcome-again/)
+
+* **[LXVI. Улучшенный Speed Dial](15.otium-welcome-back-again.md#lxvi-улучшенный-speed-dial)**
+* **[LXVII. Возрождение Site Fraud Protection](15.otium-welcome-back-again.md#lxvii-возрождение-site-fraud-protection)**
+* **[LXVIII. Битва за Reddit](15.otium-welcome-back-again.md#lxviii-битва-за-reddit)**
+  * [LXVIII.I Сдохшая прогрузка](15.otium-welcome-back-again.md#lxviiii-сдохшая-прогрузка)
+  * [LXVIII.II Каскад каскадов](15.otium-welcome-back-again.md#lxviiiii-каскад-каскадов)
+  * [LXVIII.III Массивные массивы стилей](15.otium-welcome-back-again.md#lxviiiiii-массивные-массивы-стилей)
+  * [LXVIII.IV Деноминация анимации](15.otium-welcome-back-again.md#lxviiiiv-деноминация-анимации)
+  * [LXVIII.V Размер имеет значение](15.otium-welcome-back-again.md#lxviiiv-размер-имеет-значение)
+  * [LXVIII.VI Думскроллинг](15.otium-welcome-back-again.md#lxviiivi-думскроллинг)
+* **[LXIX. Страдания по Cloudflare](15.otium-welcome-back-again.md#lxix-страдания-по-cloudflare)**
+  * [LXIX.I Семь путей к счастью](15.otium-welcome-back-again.md#lxixi-семь-путей-к-счастью)
+  * [LXIX.II Путь скорости](15.otium-welcome-back-again.md#lxixii-путь-скорости)
+  * [LXIX.III Путь печенек](15.otium-welcome-back-again.md#lxixiii-путь-печенек)
+  * [LXIX.IV Путь обмана](15.otium-welcome-back-again.md#lxixiv-путь-обмана)
+  * [LXIX.V Путь от обратного](15.otium-welcome-back-again.md#lxixv-путь-от-обратного)
+  * [LXIX.VI Путь притворства](15.otium-welcome-back-again.md#lxixvi-путь-притворства)
+  * [LXIX.VII Путь пустоты](15.otium-welcome-back-again.md#lxixvii-путь-пустоты)
+  * [LXIX.VIII Путь трассировки](15.otium-welcome-back-again.md#lxixviii-путь-трассировки)
+  * [LXIX.IX На распутье](15.otium-welcome-back-again.md#lxixix-на-распутье)
+* **[LXX. Разгон Википедии](15.otium-welcome-back-again.md#lxx-разгон-википедии)**
+* **[LXXI. Первое пришествие YouTube](15.otium-welcome-back-again.md#lxxi-первое-пришествие-youtube)**
+  * [LXXI.I Второе пришествие YouTube](15.otium-welcome-back-again.md#lxxii-второе-пришествие-youtube)
+  * [LXXI.II Прямые трансляции и другие животные](15.otium-welcome-back-again.md#lxxiii-прямые-трансляции-и-другие-животные)
+  * [LXXI.III Где YouTube сейчас?](15.otium-welcome-back-again.md#lxxiiii-где-youtube-сейчас)
+* **[LXXII. Жизнь и страдания стандарта JIL](15.otium-welcome-back-again.md#lxxii-жизнь-и-страдания-стандарта-jil)**
+
 ---
 
 ## Contents [EN]
@@ -456,3 +486,33 @@
   * [LXIV.II Windows XP (2001)](14.otium-work-in-progress-en.md#lxivii-windows-xp-2001)
   * [LXIV.III ?i??o?s ??](14.otium-work-in-progress-en.md#lxiviii-ios-)
 * **[LXV. What's Next?](14.otium-work-in-progress-en.md#lxv-whats-next)**
+
+### Part 15. Welcome Back. Again.
+
+[Read here](15.otium-welcome-back-again-en.md) · [read online](https://tflavius.github.io/welcome-again/)
+
+* **[LXVI. Speed Dial, Improved](15.otium-welcome-back-again-en.md#lxvi-speed-dial-improved)**
+* **[LXVII. Site Fraud Protection Reborn](15.otium-welcome-back-again-en.md#lxvii-site-fraud-protection-reborn)**
+* **[LXVIII. The Battle for Reddit](15.otium-welcome-back-again-en.md#lxviii-the-battle-for-reddit)**
+  * [LXVIII.I Dead on Load](15.otium-welcome-back-again-en.md#lxviiii-dead-on-load)
+  * [LXVIII.II A Cascade of Cascades](15.otium-welcome-back-again-en.md#lxviiiii-a-cascade-of-cascades)
+  * [LXVIII.III Massive Arrays of Styles](15.otium-welcome-back-again-en.md#lxviiiiii-massive-arrays-of-styles)
+  * [LXVIII.IV Redenominating Animation](15.otium-welcome-back-again-en.md#lxviiiiv-redenominating-animation)
+  * [LXVIII.V Size Matters](15.otium-welcome-back-again-en.md#lxviiiv-size-matters)
+  * [LXVIII.VI Doomscrolling](15.otium-welcome-back-again-en.md#lxviiivi-doomscrolling)
+* **[LXIX. The Cloudflare Blues](15.otium-welcome-back-again-en.md#lxix-the-cloudflare-blues)**
+  * [LXIX.I Seven Ways to Happiness](15.otium-welcome-back-again-en.md#lxixi-seven-ways-to-happiness)
+  * [LXIX.II The Way of Speed](15.otium-welcome-back-again-en.md#lxixii-the-way-of-speed)
+  * [LXIX.III The Way of the Cookie](15.otium-welcome-back-again-en.md#lxixiii-the-way-of-the-cookie)
+  * [LXIX.IV The Way of Deception](15.otium-welcome-back-again-en.md#lxixiv-the-way-of-deception)
+  * [LXIX.V The Way in Reverse](15.otium-welcome-back-again-en.md#lxixv-the-way-in-reverse)
+  * [LXIX.VI The Way of Pretense](15.otium-welcome-back-again-en.md#lxixvi-the-way-of-pretense)
+  * [LXIX.VII The Way of the Void](15.otium-welcome-back-again-en.md#lxixvii-the-way-of-the-void)
+  * [LXIX.VIII The Way of Tracing](15.otium-welcome-back-again-en.md#lxixviii-the-way-of-tracing)
+  * [LXIX.IX At the Crossroads](15.otium-welcome-back-again-en.md#lxixix-at-the-crossroads)
+* **[LXX. Speeding Up Wikipedia](15.otium-welcome-back-again-en.md#lxx-speeding-up-wikipedia)**
+* **[LXXI. The First Coming of YouTube](15.otium-welcome-back-again-en.md#lxxi-the-first-coming-of-youtube)**
+  * [LXXI.I The Second Coming of YouTube](15.otium-welcome-back-again-en.md#lxxii-the-second-coming-of-youtube)
+  * [LXXI.II Live Streams and Other Animals](15.otium-welcome-back-again-en.md#lxxiii-live-streams-and-other-animals)
+  * [LXXI.III Where Is YouTube Now?](15.otium-welcome-back-again-en.md#lxxiiii-where-is-youtube-now)
+* **[LXXII. The Life and Sorrows of the JIL Standard](15.otium-welcome-back-again-en.md#lxxii-the-life-and-sorrows-of-the-jil-standard)**
